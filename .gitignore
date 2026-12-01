@@ -1,0 +1,28 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+__pycache__/
+.venv/
+venv/
+.DS_Store
+.vscode/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Local databases and SQLite runtime files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# User-uploaded files
+server/uploads/

@@ -1,0 +1,23 @@
+
+export const subjects = [
+  { name: "Python Programming", category: "Programming" },
+  { name: "Java Programming", category: "Programming" },
+  { name: "C Programming", category: "Programming" },
+  { name: "C++ Programming", category: "Programming" },
+  { name: "JavaScript", category: "Programming" },
+  { name: "HTML", category: "Web Development" },
+  { name: "CSS", category: "Web Development" },
+  { name: "React.js", category: "Web Development" },
+  { name: "Node.js", category: "Web Development" },
+  { name: "Data Structures & Algorithms", category: "Computer Science" },
+  { name: "Database Management Systems", category: "Computer Science" },
+  { name: "Operating Systems", category: "Computer Science" },
+  { name: "Computer Networks", category: "Computer Science" },
+  { name: "Software Engineering", category: "Computer Science" },
+  { name: "Data Analytics", category: "Data Science" },
+  { name: "Machine Learning", category: "Data Science" },
+  { name: "Artificial Intelligence", category: "Data Science" },
+  { name: "Cybersecurity", category: "Computer Science" },
+  { name: "UI/UX Design", category: "Design" },
+  { name: "Frontend Development", category: "Web Development" },
+];
